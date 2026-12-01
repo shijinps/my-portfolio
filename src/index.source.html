@@ -185,8 +185,8 @@
             overflow: hidden;
             padding-top: 5.5rem;
             background:
-                radial-gradient(ellipse 65% 80% at 8% 58%, rgba(22, 42, 112, 0.45) 0%, rgba(12, 22, 62, 0.2) 48%, transparent 75%),
-                linear-gradient(105deg, #070b1a 0%, #0b1124 44%, #131823 74%, #161b25 100%);
+                radial-gradient(ellipse 58% 85% at 10% 55%, rgba(28, 44, 122, 0.45) 0%, rgba(16, 25, 68, 0.22) 48%, transparent 78%),
+                linear-gradient(100deg, #0b102d 0%, #101633 36%, #111629 56%, #0c101b 78%, #070910 100%);
         }
 
         .hero-container {
@@ -329,12 +329,6 @@
             display: flex;
             justify-content: flex-end;
             align-items: flex-end;
-            -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.75) 16%, #000 32%, #000 82%, transparent 100%),
-                linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 12%, #000 25%, #000 100%);
-            -webkit-mask-composite: source-in;
-            mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.75) 16%, #000 32%, #000 82%, transparent 100%),
-                linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 12%, #000 25%, #000 100%);
-            mask-composite: intersect;
         }
 
         .hero-portrait-img {
@@ -343,7 +337,7 @@
             max-height: calc(100vh - 4.5rem);
             object-fit: contain;
             object-position: bottom right;
-            filter: contrast(1.03) saturate(1.02);
+            filter: drop-shadow(-12px 0 36px rgba(5, 8, 18, 0.45)) contrast(1.03) saturate(1.02);
         }
 
         .hero-scroll-indicator {
@@ -396,12 +390,6 @@
             .hero-portrait-frame {
                 max-width: 440px;
                 justify-content: center;
-                -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 16%, #000 32%, #000 68%, rgba(0, 0, 0, 0.55) 84%, transparent 100%),
-                    linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 12%, #000 26%, #000 100%);
-                -webkit-mask-composite: source-in;
-                mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 16%, #000 32%, #000 68%, rgba(0, 0, 0, 0.55) 84%, transparent 100%),
-                    linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 12%, #000 26%, #000 100%);
-                mask-composite: intersect;
             }
 
             .hero-portrait-img {
@@ -1038,7 +1026,7 @@
             <!-- Right Column: Studio Portrait -->
             <div class="hero-portrait-col" data-aos="fade-left" data-aos-delay="120">
                 <div class="hero-portrait-frame">
-                    <img src="assets/images/front-image/SHIJIN-PS-CYBER-SECURITY-PROFESSIONAL.png"
+                    <img src="assets/images/front-image/shijin-hero-portrait.png"
                          alt="Shijin P S - Cybersecurity Professional"
                          class="hero-portrait-img">
                 </div>
