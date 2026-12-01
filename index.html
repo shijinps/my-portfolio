@@ -7,7 +7,7 @@
     <title>Shijin P S - Cybersecurity Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Fira+Code:wght@400;500;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -15,7 +15,7 @@
         :root {
             --bg-primary: #0a0a0a;
             --bg-card: #0f172a;
-            --bg-header: rgba(10, 10, 10, 0.8);
+            --bg-header: rgba(8, 12, 26, 0.65);
             --text-primary: #cbd5e1;
             --text-headings: #e6f1ff;
             --text-muted: #8892b0;
@@ -171,35 +171,243 @@
             /* Clearer shadow */
         }
 
-        /* Hero section alignment */
+        /* Editorial Hero Section */
         #hero-section {
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+            position: relative;
+            width: 100%;
             min-height: 100vh;
-            text-align: center;
-            padding-top: 4rem;
-            /* To account for fixed header */
+            display: flex;
+            align-items: stretch;
+            overflow: hidden;
+            padding-top: 5.5rem;
+            background:
+                radial-gradient(ellipse 65% 80% at 8% 58%, rgba(22, 42, 112, 0.45) 0%, rgba(12, 22, 62, 0.2) 48%, transparent 75%),
+                linear-gradient(105deg, #070b1a 0%, #0b1124 44%, #131823 74%, #161b25 100%);
         }
 
-        #hero-section p {
+        .hero-container {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .hero-content {
+            text-align: left;
+            padding: 2.5rem 0 4.5rem;
             max-width: 600px;
-            /* Limit width for readability */
-            margin-left: auto;
-            margin-right: auto;
         }
 
-        #hero-section h1 {
-            color: var(--text-headings);
+        .hero-eyebrow {
+            font-family: 'Inter', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.24em;
+            text-transform: uppercase;
+            color: #24b8b8;
+            margin-bottom: 1.35rem;
         }
 
-        #hero-section h2 {
-            color: var(--text-muted);
+        .hero-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 500;
+            font-size: clamp(3.35rem, 6.2vw, 5.5rem);
+            line-height: 1.04;
+            letter-spacing: -0.01em;
+            color: #f8fafc;
+            margin-bottom: 1.65rem;
         }
 
-        #hero-section p {
-            color: var(--text-primary);
+        .hero-title-accent {
+            display: block;
+            color: #23b5b5;
+        }
+
+        .hero-description {
+            font-family: 'Inter', sans-serif;
+            font-size: 1.0625rem;
+            line-height: 1.75;
+            color: #a9b6ca;
+            max-width: 500px;
+            margin-bottom: 2.4rem;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .hero-cta-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            background-color: #10a39e;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 1rem 1.85rem;
+            border-radius: 2px;
+            border: 1px solid #10a39e;
+            transition: background-color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+        }
+
+        .hero-cta-primary:hover {
+            background-color: #14b8b2;
+            border-color: #14b8b2;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(16, 163, 158, 0.28);
+        }
+
+        .hero-cta-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: transparent;
+            color: #e2e8f0;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.75rem;
+            font-weight: 600;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            padding: 1rem 1.85rem;
+            border-radius: 2px;
+            border: 1px solid rgba(148, 163, 184, 0.32);
+            transition: border-color 0.25s ease, color 0.25s ease, background-color 0.25s ease, transform 0.2s ease;
+        }
+
+        .hero-cta-secondary:hover {
+            border-color: #23b5b5;
+            color: #ffffff;
+            background-color: rgba(35, 181, 181, 0.08);
+            transform: translateY(-2px);
+        }
+
+        .hero-socials {
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            margin-top: 1.75rem;
+        }
+
+        .hero-social-link {
+            color: #7e8ba3;
+            font-size: 1.05rem;
+            transition: color 0.25s ease, transform 0.2s ease;
+        }
+
+        .hero-social-link:hover {
+            color: #24b8b8;
+            transform: translateY(-2px);
+        }
+
+        .hero-portrait-col {
+            position: relative;
+            align-self: end;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-end;
+            height: 100%;
+            min-height: 460px;
+        }
+
+        .hero-portrait-frame {
+            position: relative;
+            width: 100%;
+            max-width: 620px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: flex-end;
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.75) 16%, #000 32%, #000 82%, transparent 100%),
+                linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 12%, #000 25%, #000 100%);
+            -webkit-mask-composite: source-in;
+            mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.75) 16%, #000 32%, #000 82%, transparent 100%),
+                linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.85) 12%, #000 25%, #000 100%);
+            mask-composite: intersect;
+        }
+
+        .hero-portrait-img {
+            display: block;
+            width: 100%;
+            max-height: calc(100vh - 4.5rem);
+            object-fit: contain;
+            object-position: bottom right;
+            filter: contrast(1.03) saturate(1.02);
+        }
+
+        .hero-scroll-indicator {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 20;
+            color: #94a3b8;
+            font-size: 1rem;
+            padding: 0.5rem;
+            transition: color 0.25s ease, transform 0.25s ease;
+            animation: heroChevronFloat 2.4s ease-in-out infinite;
+        }
+
+        .hero-scroll-indicator:hover {
+            color: #24b8b8;
+        }
+
+        @keyframes heroChevronFloat {
+            0%, 100% {
+                transform: translateX(-50%) translateY(0);
+            }
+            50% {
+                transform: translateX(-50%) translateY(5px);
+            }
+        }
+
+        @media (max-width: 1023px) {
+            #hero-section {
+                padding-top: 6rem;
+                min-height: auto;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .hero-content {
+                padding: 1.5rem 0 1rem;
+                max-width: 100%;
+            }
+
+            .hero-portrait-col {
+                justify-content: center;
+                min-height: 360px;
+            }
+
+            .hero-portrait-frame {
+                max-width: 440px;
+                justify-content: center;
+                -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 16%, #000 32%, #000 68%, rgba(0, 0, 0, 0.55) 84%, transparent 100%),
+                    linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 12%, #000 26%, #000 100%);
+                -webkit-mask-composite: source-in;
+                mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.55) 16%, #000 32%, #000 68%, rgba(0, 0, 0, 0.55) 84%, transparent 100%),
+                    linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.75) 12%, #000 26%, #000 100%);
+                mask-composite: intersect;
+            }
+
+            .hero-portrait-img {
+                max-height: 62vh;
+                object-position: bottom center;
+            }
+
+            .hero-scroll-indicator {
+                display: none;
+            }
         }
 
         /* Mobile menu specific styles */
@@ -781,41 +989,64 @@
         </div>
     </header>
 
-    <main class="container mx-auto px-6 md:px-12">
-        <!-- Hero Section -->
-        <section id="hero-section" class="relative">
-            <canvas id="particle-canvas"></canvas> <!-- Particle canvas for background -->
-            <div class="relative z-10 w-full" data-aos="fade-up">
-                <p class="text-base md:text-lg font-medium accent-text mb-4">Hello, my name is</p>
-                <h1 class="text-5xl md:text-7xl lg:text-8xl font-extrabold text-white leading-tight mb-4">Shijin P S.
+    <canvas id="particle-canvas"></canvas> <!-- Particle canvas for background -->
+
+    <!-- Hero Section -->
+    <section id="hero-section">
+        <div class="container mx-auto px-6 md:px-12 hero-container">
+            <!-- Left Column: Editorial Intro -->
+            <div class="hero-content" data-aos="fade-up">
+                <p class="hero-eyebrow">Cybersecurity Professional &bull; VAPT &bull; Cloud Security</p>
+                <h1 class="hero-title">
+                    Shijin
+                    <span class="hero-title-accent">P S</span>
                 </h1>
-                <h2 class="text-2xl md:text-4xl font-semibold text-[#b0b0b0] mb-8">Cybersecurity Professional</h2>
-                <p class="mt-6 text-lg md:text-xl leading-relaxed mb-10 text-[#a0a0a0]">I'm a VAPT, Network Security,
-                    and Cloud Security Specialist
-                    specializing in identifying vulnerabilities and protecting digital infrastructures. My passion lies
-                    in the continuous pursuit of securing the digital world.</p>
-                <div class="flex flex-wrap justify-center items-center gap-3 md:gap-4">
-                    <a href="mailto:shijinps101010@gmail.com" class="hero-btn-primary">
-                        <i class="fas fa-envelope mr-2"></i> Get In Touch
+                <p class="hero-description">
+                    VAPT, Network Security, and Cloud Security Specialist specializing in identifying
+                    vulnerabilities and protecting digital infrastructures. Dedicated to strengthening
+                    security postures and securing the digital world.
+                </p>
+                <div class="hero-actions">
+                    <a href="#about" class="hero-cta-primary">
+                        <span>Explore My Work</span>
+                        <i class="fas fa-arrow-right text-xs"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/shijinps/" target="_blank" rel="noopener noreferrer"
-                        class="hero-btn-outline">
-                        <i class="fab fa-linkedin-in mr-2"></i> LinkedIn
+                    <a href="#contact" class="hero-cta-secondary">
+                        Get In Touch
                     </a>
-                    <a href="https://github.com/shijinps" target="_blank" rel="noopener noreferrer"
-                        class="hero-btn-outline">
-                        <i class="fab fa-github mr-2"></i> GitHub
+                </div>
+                <div class="hero-socials" aria-label="Social and Contact Links">
+                    <a href="mailto:shijinps101010@gmail.com" class="hero-social-link" title="Email: shijinps101010@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
                     </a>
-                    <a href="https://discord.com/users/1218902686791897218" target="_blank" rel="noopener noreferrer"
-                        onclick="copyDiscordTag()"
-                        class="hero-btn-outline flex items-center group cursor-pointer"
-                        title="Connect on Discord">
-                        <i class="fab fa-discord mr-2 text-[#5865F2] group-hover:scale-110 transition-transform"></i>
-                        <span>Discord</span>
+                    <a href="https://www.linkedin.com/in/shijinps/" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="LinkedIn" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/shijinps" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="GitHub" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://discord.com/users/1218902686791897218" target="_blank" rel="noopener noreferrer" onclick="copyDiscordTag()" class="hero-social-link" title="Discord" aria-label="Discord">
+                        <i class="fab fa-discord"></i>
                     </a>
                 </div>
             </div>
-        </section>
+
+            <!-- Right Column: Studio Portrait -->
+            <div class="hero-portrait-col" data-aos="fade-left" data-aos-delay="120">
+                <div class="hero-portrait-frame">
+                    <img src="assets/images/front-image/SHIJIN-PS-CYBER-SECURITY-PROFESSIONAL.png"
+                         alt="Shijin P S - Cybersecurity Professional"
+                         class="hero-portrait-img">
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="hero-scroll-indicator" aria-label="Scroll to About section">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <main class="container mx-auto px-6 md:px-12">
 
         <!-- About Section -->
         <section id="about" class="py-20 md:py-32" data-aos="fade-up">
