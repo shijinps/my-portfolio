@@ -43,6 +43,10 @@
         }
 
         /* Custom styles to match the Farhan Ansari example */
+        html, body {
+            overflow-x: clip;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             /* A font similar to the example */
@@ -218,15 +222,16 @@
         .hero-title {
             font-family: 'Playfair Display', Georgia, serif;
             font-weight: 500;
-            font-size: clamp(3.35rem, 6.2vw, 5.5rem);
-            line-height: 1.04;
+            font-size: clamp(2.65rem, 5.4vw, 5.15rem);
+            line-height: 1.08;
             letter-spacing: -0.01em;
+            white-space: nowrap;
             color: #f8fafc;
             margin-bottom: 1.65rem;
         }
 
         .hero-title-accent {
-            display: block;
+            display: inline;
             color: #23b5b5;
         }
 
